@@ -853,7 +853,8 @@ Stabilized managed heap (`GC.GetTotalMemory(true)`) after provisioning `N` warme
 ## 25. Author
 
 **Author:** Yuri Vieira<br>
-**GitHub:** [https://github.com/DevYuriVieira](https://github.com/DevYuriVieira)
+**GitHub:** [https://github.com/DevYuriVieira](https://github.com/DevYuriVieira)<br>
+**Copyright:** © 2026 Yuri Vieira — All Rights Reserved (no permission to copy, modify, or redistribute without written consent).
 
 ---
 
@@ -1686,4 +1687,5 @@ Medição de heap gerenciado estabilizado (`GC.GetTotalMemory(true)`) após mate
 ## 25. Autor
 
 **Autor:** Yuri Vieira<br>
-**GitHub:** [https://github.com/DevYuriVieira](https://github.com/DevYuriVieira)
+**GitHub:** [https://github.com/DevYuriVieira](https://github.com/DevYuriVieira)<br>
+**Copyright:** © 2026 Yuri Vieira — Todos os Direitos Reservados (proibida cópia, modificação ou redistribuição sem autorização por escrito).
