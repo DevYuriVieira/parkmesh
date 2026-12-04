@@ -24,6 +24,14 @@
 
 ---
 
+## Visual Preview
+
+<p align="center">
+  <img src="docs/screenshots/desktop-digital-twin.png" alt="ParkMesh 2D CAD/BMS Digital Twin Console" width="92%" />
+</p>
+
+---
+
 <a name="-english"></a>
 # 🇺🇸 English
 
